@@ -4,6 +4,10 @@
 
 This is a small React practice project for learning how login and registration work. It has a login page, a register page, and a dashboard that only signed-in users can open. React Context keeps track of the signed-in user, and JSON Server saves account details in a local file.
 
+## Live preview
+
+The interface is deployed on Vercel. Login and registration use the local JSON Server, so those features work when the app is run on your computer with `npm start`.
+
 ## Start the project
 
 1. Install [Node.js](https://nodejs.org/) if needed.
